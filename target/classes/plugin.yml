@@ -1,0 +1,10 @@
+name: NoBreakingUntilMaking
+main: com.example.nobreaking.ToolGuardPlugin
+version: 0.1.0
+api-version: 1.20
+author: MaxCherya
+description: Prevent breaking blocks without correct tools
+permissions:
+  nobreaking.bypass:
+    description: Bypass tool checks
+    default: false
